@@ -565,7 +565,7 @@ export default function PlantSystemApp() {
   if (loading) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-slate-100 text-slate-500 text-sm">
-        Loading Plant Operations Hub...
+        Loading [TG] Maintenance Operations Hub...
       </div>
     );
   }
@@ -751,7 +751,7 @@ export default function PlantSystemApp() {
               )}
               <div className="min-w-0">
                 <h1 className="font-bold text-sm sm:text-base truncate">
-                  {moduleView === 'HOME' && 'Plant Operations Hub'}
+                  {moduleView === 'HOME' && '[TG] Maintenance Operations Hub'}
                   {moduleView === 'PARTS' && '1. Spare Part Inventory'}
                   {moduleView === 'ASSETS' && '2. Asset Management'}
                   {moduleView === 'REQUISITIONS' && '3. Maintenance Requests & Work Orders'}
